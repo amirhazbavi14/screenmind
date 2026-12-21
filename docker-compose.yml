@@ -1,0 +1,17 @@
+version: "3.9"
+services:
+  screenmind:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8765:8765"
+    volumes:
+      - screenmind-data:/data
+    environment:
+      SCREENMIND_DATA_DIR: /data
+      SCREENMIND_ENGINE: llamacpp
+      SCREENMIND_ALLOW_NETWORK: "false"
+
+volumes:
+  screenmind-data:
