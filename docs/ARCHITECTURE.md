@@ -1,0 +1,3 @@
+# ScreenMind Architecture
+
+## Data flow
